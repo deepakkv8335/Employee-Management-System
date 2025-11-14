@@ -1,0 +1,161 @@
+body {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container, .form-container, .delete-container {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    width: 90%;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.container { max-width: 1100px; padding: 40px; }
+.form-container, .delete-container { max-width: 600px; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    text-align: center;
+    color: #2d3436;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+p {
+    font-size: 1.1rem;
+    color: #2d3436;
+    margin-bottom: 30px;
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+.table thead {
+    background: linear-gradient(45deg, #6c5ce7, #0984e3);
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.table-hover tbody tr:hover {
+    background-color: rgba(108, 92, 231, 0.1);
+    transition: 0.3s;
+}
+td, th {
+    text-align: center;
+    vertical-align: middle;
+}
+.no-data {
+    color: #636e72;
+    font-style: italic;
+}
+
+form label {
+    font-weight: 500;
+    color: #2d3436;
+}
+form input, form select {
+    border-radius: 10px;
+    border: 1px solid #ced4da;
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 100%;
+    transition: 0.3s;
+}
+form input:focus, form select:focus {
+    border-color: #6c5ce7;
+    box-shadow: 0 0 10px rgba(108, 92, 231, 0.3);
+    outline: none;
+}
+
+.btn-sm {
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+@keyframes gradientShift {
+    0% { background-position: left; }
+    100% { background-position: right; }
+}
+
+.btn-success {
+    background: linear-gradient(45deg, #00b894, #00cec9, #0984e3);
+    background-size: 300% 300%;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 26px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(0, 206, 201, 0.4);
+    transition: all 0.3s ease;
+    animation: gradientShift 3s infinite alternate;
+}
+.btn-success:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 206, 201, 0.6);
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #0984e3, #6c5ce7);
+    border: none;
+}
+.btn-primary:hover {
+    background: linear-gradient(45deg, #6c5ce7, #0984e3);
+    transform: scale(1.05);
+}
+
+.btn-danger {
+    background: linear-gradient(45deg, #d63031, #ff7675, #e17055);
+    background-size: 300% 300%;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 26px;
+    font-weight: 600;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(214, 48, 49, 0.4);
+    transition: all 0.3s ease;
+    animation: gradientShift 3s infinite alternate;
+}
+.btn-danger:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(214, 48, 49, 0.6);
+}
+
+.btn-secondary {
+    background: linear-gradient(45deg, #636e72, #b2bec3);
+    border: none;
+    border-radius: 30px;
+    padding: 10px 26px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: white;
+    transition: 0.3s ease;
+}
+.btn-secondary:hover {
+    background: linear-gradient(45deg, #b2bec3, #636e72);
+    transform: translateY(-2px);
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
